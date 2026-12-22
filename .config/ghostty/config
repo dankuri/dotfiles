@@ -10,6 +10,7 @@ background-blur = true
 shell-integration-features = ssh-env
 macos-icon=holographic
 macos-non-native-fullscreen=padded-notch
+copy-on-select=both
 
 # for macos change alt to cmd
 keybind = alt+digit_1=text:\x011
